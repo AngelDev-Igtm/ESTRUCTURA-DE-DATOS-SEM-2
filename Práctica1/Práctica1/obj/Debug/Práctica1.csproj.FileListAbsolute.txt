@@ -1,0 +1,14 @@
+C:\Users\frosa\OneDrive\Documentos\Astral\Práctica1\Práctica1\bin\Debug\Práctica1.exe.config
+C:\Users\frosa\OneDrive\Documentos\Astral\Práctica1\Práctica1\bin\Debug\Práctica1.exe
+C:\Users\frosa\OneDrive\Documentos\Astral\Práctica1\Práctica1\bin\Debug\Práctica1.pdb
+C:\Users\frosa\OneDrive\Documentos\Astral\Práctica1\Práctica1\obj\Debug\Práctica1.csproj.AssemblyReference.cache
+C:\Users\frosa\OneDrive\Documentos\Astral\Práctica1\Práctica1\obj\Debug\Práctica1.csproj.CoreCompileInputs.cache
+C:\Users\frosa\OneDrive\Documentos\Astral\Práctica1\Práctica1\obj\Debug\Práctica1.exe
+C:\Users\frosa\OneDrive\Documentos\Astral\Práctica1\Práctica1\obj\Debug\Práctica1.pdb
+C:\Users\USER\OneDrive\Documentos\GitHub\Estructura_de_Datos_uwu\Práctica1\Práctica1\bin\Debug\Práctica1.exe.config
+C:\Users\USER\OneDrive\Documentos\GitHub\Estructura_de_Datos_uwu\Práctica1\Práctica1\bin\Debug\Práctica1.exe
+C:\Users\USER\OneDrive\Documentos\GitHub\Estructura_de_Datos_uwu\Práctica1\Práctica1\bin\Debug\Práctica1.pdb
+C:\Users\USER\OneDrive\Documentos\GitHub\Estructura_de_Datos_uwu\Práctica1\Práctica1\obj\Debug\Práctica1.csproj.AssemblyReference.cache
+C:\Users\USER\OneDrive\Documentos\GitHub\Estructura_de_Datos_uwu\Práctica1\Práctica1\obj\Debug\Práctica1.csproj.CoreCompileInputs.cache
+C:\Users\USER\OneDrive\Documentos\GitHub\Estructura_de_Datos_uwu\Práctica1\Práctica1\obj\Debug\Práctica1.exe
+C:\Users\USER\OneDrive\Documentos\GitHub\Estructura_de_Datos_uwu\Práctica1\Práctica1\obj\Debug\Práctica1.pdb
