@@ -163,5 +163,53 @@ namespace Práctica1
             }
             Console.WriteLine("Lista ordenada correctamente.");
         }
+        public static void BusquedaInterpolacion ()
+        {
+            if (cabecera == null)
+            {
+                Console.WriteLine("LISTA VACIA");
+                return;
+            }
+            Console.Write("Ingrese código numérico: ");
+            int valor = int.Parse(Console.ReadLine());
+
+            // Contar nodos
+            int longitud = 0;
+            Alumno temp = cabecera;
+            while (temp != null)
+            {
+                longitud++;
+                temp = temp.Siguiente;
+            }
+            // Pasar el arreglo
+            Alumno[] arreglo = new Alumno[longitud];
+            temp = cabecera;
+            for (int i = 0; i < longitud; i++)
+            {
+                arreglo[i] = temp;
+                temp = temp.Siguiente;
+            }
+            int bajo  = 0, alto = longitud -1;
+            while (bajo <= alto)
+            {
+                int valBajo = int.Parse(arreglo[bajo].Codigo.Substring(1, 4));
+                int valAlto = int.Parse(arreglo[alto].Codigo.Substring(1, 4));
+                if (valAlto == valBajo) break;
+                int pos = bajo + ((valor - valBajo) * (alto - bajo)) / (valAlto - valBajo);
+                int actual = int.Parse(arreglo[pos].Codigo.Substring(1, 4));
+
+                if (actual == valor)
+                {
+                    Console.WriteLine("ENCONTRADO");
+                    Console.WriteLine(arreglo[pos].Nombres);
+                    return;
+                }
+                if (actual < valor)
+                    bajo = pos + 1;
+                else
+                    alto = pos - 1;
+                
+            }
+        }
     }
 }

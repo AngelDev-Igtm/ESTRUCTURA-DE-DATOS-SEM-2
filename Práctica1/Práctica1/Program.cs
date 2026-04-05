@@ -15,13 +15,13 @@ namespace Práctica1
             do
             {
                 Console.WriteLine("  *___________________________* ");
-                Console.WriteLine("  |      |Menú de Opciones|   |");
-                Console.WriteLine("  |   1. Registrar Alumno     |");
-                Console.WriteLine("  |     2. Mostrar Lista      |");
-                Console.WriteLine("  | 3. N° Alumnos Registrados |");
-                Console.WriteLine("  | 4.    Buscar Alumno       |");
-                Console.WriteLine("  | 5.    Ordenar Alumno      |");
-                Console.WriteLine("  |        6. Salir           |");
+                Console.WriteLine("  |      |Menú de Opciones|    |");
+                Console.WriteLine("  |   1. Registrar Alumno      |");
+                Console.WriteLine("  |     2. Mostrar Lista       |");
+                Console.WriteLine("  | 3. N° Alumnos Registrados  |");
+                Console.WriteLine("  | 4.    Buscar Alumno        |");
+                Console.WriteLine("  | 5.    Ordenar Alumno       |");
+                Console.WriteLine("  |6.Busqueda Por Interpolacion|");
                 Console.WriteLine("  *---------------------------*");
                 Console.WriteLine("  Seleccione una Opcion: ");
                 opcion = int.Parse(Console.ReadLine());
@@ -42,8 +42,11 @@ namespace Práctica1
                     case 5:
                         Opciones.OrdenarAlumno();
                         break;
+                    case 6:
+                        Opciones.BusquedaInterpolacion();
+                        break;
                 }
-            } while (opcion != 6);
+            } while (opcion != 7);
         }
     }
 }
